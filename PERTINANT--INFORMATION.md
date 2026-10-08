@@ -6,7 +6,7 @@ The basic system consists of a fruit-holding container, motor-driven cutting ass
 
 The main objectives of the project are:
 
-1. To reduce fruit preparation time.
+1. To reduce fruit chopping time.
 
 1. To reduce manual effort.
 
