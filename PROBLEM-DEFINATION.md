@@ -1,0 +1,2 @@
+Manual fruit chopping takes more time and effort and can cause uneven cutting. It may also increase the risk of hand injuries and create mess while chopping.
+The aim of this project is to design a simple, safe, compact, and easy-to-use fruit chopping machine that can chop different types of fruits quickly and uniformly, while reducing human effort and improving safety.
